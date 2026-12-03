@@ -54,6 +54,6 @@ if __name__ == "__main__":
     print("Config")
     print(f"{PROJECT_NAME = }")
     print(f"{ENV = }")
-    print(f"{QUANDL_API_KEY = }")
+    print(f"QUANDL_API_KEY is set = {bool(QUANDL_API_KEY)}")
 else:
     pass
