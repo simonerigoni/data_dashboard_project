@@ -27,12 +27,12 @@ I have decided to build a finance data dashboard using the data from [quandl](ht
 
 This project uses Python 3.15 and the most important packages are:
 
-* [NumPy](https://www.numpy.org/)
-* [dash](https://plot.ly/dash/)
-* [django](https://www.djangoproject.com/)
-* [django-plotly-dash](https://pypi.org/project/django-plotly-dash/)
-* [Pandas](http://pandas.pydata.org)
-* [Quandl](https://pypi.org/project/Quandl/)
+- [NumPy](https://www.numpy.org/)
+- [dash](https://plot.ly/dash/)
+- [django](https://www.djangoproject.com/)
+- [django-plotly-dash](https://pypi.org/project/django-plotly-dash/)
+- [Pandas](http://pandas.pydata.org)
+- [Quandl](https://pypi.org/project/Quandl/)
 
 ## Data
 
