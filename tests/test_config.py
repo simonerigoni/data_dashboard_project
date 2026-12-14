@@ -1,4 +1,7 @@
+"""Unit tests of the config module."""
+
 import json
+import runpy
 
 import pytest
 
@@ -47,3 +50,21 @@ def test_load_local_settings_missing_files_raises(tmp_path, monkeypatch):
     _patch_config_file(monkeypatch, tmp_path)
     with pytest.raises(Exception, match="Neither .env nor local.settings.json"):
         config._load_local_settings()
+
+
+# Printed by `python -m src.config`, in definition order.
+CONSTANTS = [
+    "PROJECT_NAME",
+    "ENV",
+]
+# Printed only as `X is set = True/False`, never with their value.
+SECRETS = ["QUANDL_API_KEY"]
+
+
+def test_python_dash_m_prints_constants(capsys: pytest.CaptureFixture[str]) -> None:
+    """python -m src.config prints the settings but not the secrets."""
+    namespace = runpy.run_module("src.config", run_name="__main__")
+    lines = capsys.readouterr().out.splitlines()
+    expected = ["Config"] + [f"{name} = {namespace[name]!r}" for name in CONSTANTS]
+    expected += [f"{name} is set = {bool(namespace[name])}" for name in SECRETS]
+    assert lines == expected
