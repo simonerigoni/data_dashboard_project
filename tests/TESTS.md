@@ -18,7 +18,7 @@ From the root of the repository, after `uv sync`:
 - `tests/test_finance_data.py`: the finance data script prints the Quandl result. Quandl is replaced by a fake.
 - `tests/test_quandl.py`: the Quandl client needs an API key, and its `get` and `get_table` calls return the data as a DataFrame. The Quandl calls are replaced by fakes.
 
-`tests/test_config.py` and `tests/test_finance_data.py` also have an `if __name__ == "__main__":` block, which is tested too.
+`src/config.py` and `finance_data.py` also have an `if __name__ == "__main__":` block, which is tested too.
 
 ## Fixtures
 
