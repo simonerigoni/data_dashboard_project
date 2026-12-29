@@ -69,7 +69,7 @@ Tests are implemented using `pytest` and coverage is tracked with `pytest-cov`. 
 
 ## Running the code
 
-## Console
+### Console
 
 From the project folder run `python finance_data.py`
 
